@@ -13,6 +13,7 @@ Dans « Hard », en plus de l’apparition d’ennemi toutes les 2 secondes, i
 Et enfin, dans « Expert », les ennemis ont eux aussi la possibilité d'envoyer des missiles. Mais **attention**, si un missile vous touche, c'est **_Game Over_**.
 
 
+##
 Besoin d'une pause ? Appuyez sur _Echap_ et votre partie vous attendra.
 
 Pour l'instant, je n'ai pas encore mis en place de système de vies donc si vous vous faîtes toucher, vous mourrez directement et si un ennemi arrive à passer, il ne se passe rien.
